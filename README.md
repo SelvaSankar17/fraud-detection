@@ -1,5 +1,7 @@
 # 🛡️ Financial Fraud Detection & Risk Intelligence System
 
+**Live demo:** [https://fraud-detection-amszgjcjpgftchp24yrrwk.streamlit.app/](https://fraud-detection-amszgjcjpgftchp24yrrwk.streamlit.app/)
+
 ML-based fraud detection prototype on the synthetic **PaySim** dataset, with SHAP explainability and a Streamlit app.
 > PaySim is synthetic data, so this is a real-world-inspired prototype, not a production bank system.
 
